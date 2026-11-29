@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>World in Film</title>
+  <meta name="description" content="Explore environmental documentaries and conservation organizations across eight biomes.">
+  <script>
+    (() => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      try {
+        if (sessionStorage.getItem('world-in-film-entrance-seen')) return;
+      } catch {}
+      document.documentElement.classList.add('show-entrance');
+      setTimeout(() => document.documentElement.classList.remove('show-entrance'), 3300);
+    })();
+  </script>
+  <link rel="preload" href="assets/globe-start.png" as="image">
+  <link rel="preload" href="assets/globe-map.png" as="image">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="entrance" class="entrance">
+    <canvas class="entrance-globe" width="220" height="220" aria-hidden="true"></canvas>
+    <button class="entrance-skip" type="button">Skip intro</button>
+  </div>
+  <a class="skip" href="#collection">Skip to collection</a>
+  <header>
+    <a href="#rainforest" class="brand" aria-label="World in Film home"><img src="assets/world-in-film.png" alt="World in Film" width="788" height="115"></a>
+  </header>
+  <nav role="tablist" aria-label="Biome collections"></nav>
+  <main id="collection" role="tabpanel" tabindex="0"></main>
+  <footer>
+    <a class="footer-name" href="#rainforest">World in Film</a>
+    <a class="art-credit" href="https://theartofeducation.edu/">Biome icons · The Art of Education University</a>
+  </footer>
+  <script src="app.js"></script>
+  <script src="entrance.js"></script>
+</body>
+</html>

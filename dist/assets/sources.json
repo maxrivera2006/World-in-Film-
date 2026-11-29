@@ -1,0 +1,116 @@
+{
+  "power": {
+    "path": "/workspace/scratch/world-film-assets/power.jpg",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/645a9bc03ef10d78cfb6f38f/665456c9-a71a-426c-8edb-a3d4e14bd55f/Screenshot+2025-05-13+at+5.11.47%E2%80%AFPM.png",
+    "source": "https://powerofonefilm.com/",
+    "credit": "The Power of One \u2014 official website image",
+    "bytes": 4897378,
+    "alt": "A person walks along a path in dense rainforest",
+    "illustrative": false,
+    "dimensions": [
+      2500,
+      1098
+    ]
+  },
+  "together": {
+    "path": "/workspace/scratch/world-film-assets/water.jpg",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/65bc1ab6ef493a75fb348191/25e74d23-9197-4f28-a28c-d82efb494176/horizontal+afro+ingles+sin+nada.jpg",
+    "source": "https://www.together4water.com/",
+    "credit": "Together for Water \u2014 Roots & Routes IC / Selvas Producciones",
+    "bytes": 1243942,
+    "alt": "Together for Water official composite image of river swimmers, rainforest and community members",
+    "illustrative": false,
+    "dimensions": [
+      2500,
+      1750
+    ]
+  },
+  "forest": {
+    "path": "/workspace/scratch/world-film-assets/forest.jpg",
+    "image_url": "https://cdn.prod.website-files.com/64d055032bf364da31954ff9/6568f166c59fcdc7df559b11_web.cover.jpg",
+    "source": "https://www.filmsfortheforest.org/films/understory",
+    "credit": "Understory \u2014 Colin Arisman, via Films for the Forest",
+    "alt": "A sailboat rests on still water between forested shores",
+    "illustrative": false,
+    "dimensions": [
+      2500,
+      1413
+    ]
+  },
+  "meet": {
+    "path": "/workspace/scratch/world-film-assets/meet.jpg",
+    "image_url": "https://www.meettheocean.org/uploads/1/3/6/2/136282184/background-images/608205859.jpg",
+    "source": "https://www.meettheocean.org/podcast/",
+    "credit": "Meet the Ocean \u2014 official website photograph",
+    "alt": "Ice floes floating in dark ocean water",
+    "illustrative": false,
+    "dimensions": [
+      1928,
+      1500
+    ]
+  },
+  "ops": {
+    "path": "/workspace/scratch/world-film-assets/ops.jpg",
+    "image_url": "https://opsociety.org/wp-content/uploads/2021/07/Dolphins-silhouette-minus-man.jpg",
+    "source": "https://opsociety.org/",
+    "credit": "Oceanic Preservation Society \u2014 official website photograph",
+    "bytes": 171026,
+    "alt": "Dolphins silhouetted beneath blue ocean water",
+    "illustrative": false,
+    "dimensions": [
+      1920,
+      1080
+    ]
+  },
+  "org": {
+    "path": "/workspace/scratch/world-film-assets/org.jpg",
+    "image_url": "https://oceanicresearch.org/wp-content/uploads/2025/08/colorful-coral-reef-marine-life-tropical-fish.jpg",
+    "source": "https://oceanicresearch.org/",
+    "credit": "Oceanic Research Group \u2014 official website photograph",
+    "bytes": 57493,
+    "alt": "Colorful fish swimming over a coral reef",
+    "illustrative": false,
+    "dimensions": [
+      675,
+      506
+    ]
+  },
+  "exquisite": {
+    "path": "/workspace/scratch/world-film-assets/wasteland.jpg",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5ab4598f5b409b249348e8a9/1524011126975-RSVQS60ATXUY37XDI6K8/CC%3Ddune+%26+blu+sky-IMG0012+Key+Art+Portrait+V2.jpg",
+    "source": "https://www.backcountrypictures.com/film-content",
+    "credit": "Exquisite Wasteland \u2014 Backcountry Pictures key art",
+    "bytes": 4510985,
+    "alt": "Exquisite Wasteland official desert dune key art",
+    "illustrative": false,
+    "dimensions": [
+      1320,
+      1930
+    ]
+  },
+  "mojave": {
+    "path": "/workspace/scratch/world-film-assets/mojave.jpg",
+    "image_url": "https://www.nps.gov/articles/000/images/DSC_3914_1.jpg",
+    "source": "https://www.nps.gov/articles/000/desert-bighorn-sheep-connecting-a-desert-landscape.htm",
+    "credit": "Illustrative Mojave Desert fieldwork photo \u2014 National Park Service",
+    "bytes": 702141,
+    "alt": "Researchers walking across a Mojave Desert valley",
+    "illustrative": true,
+    "dimensions": [
+      2100,
+      1400
+    ]
+  },
+  "onda": {
+    "path": "/workspace/scratch/world-film-assets/essential.jpg",
+    "image_url": "https://www.blm.gov/sites/default/files/styles/hero_lg_content/public/images/2022-07/or_southsteens_photo1_20220727.jpg",
+    "source": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/oregon-washington/southsteens",
+    "credit": "Illustrative South Steens high desert photograph \u2014 Bureau of Land Management",
+    "alt": "Wild horses standing in sagebrush at South Steens, Oregon",
+    "illustrative": true,
+    "dimensions": [
+      1300,
+      470
+    ]
+  }
+}

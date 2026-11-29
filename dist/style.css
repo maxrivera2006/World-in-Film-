@@ -1,0 +1,118 @@
+@font-face { font-family: 'Archivo Black'; src: url('assets/archivo-black.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Open Sans'; src: url('assets/open-sans-regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Open Sans'; src: url('assets/open-sans-bold.ttf') format('truetype'); font-weight: 700; font-display: swap; }
+
+:root {
+  --ink: #10243a;
+  --paper: #fcf5e9;
+  --accent: #286548;
+  --wash: #e7efdc;
+  --gutter: max(5vw, calc((100vw - 1300px) / 2));
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'Open Sans', Arial, sans-serif; }
+a { color: inherit; }
+button { font: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid #146770; outline-offset: 3px; }
+.skip { position: absolute; top: -60px; background: white; padding: 12px; z-index: 2; }
+.skip:focus { top: 0; }
+header { padding: 26px var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: 25px; border-top: 5px solid #17646b; }
+.brand { display: block; width: clamp(170px, 33vw, 350px); }
+.brand img { display: block; width: 100%; height: auto; }
+nav { background: #fffaf0; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)) minmax(68px, .65fr); gap: 5px; padding: 8px var(--gutter); border-block: 1px solid #dcd7cb; }
+nav button { min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 7px 3px; line-height: 1.2; font-size: 14px; color: var(--ink); border: 1px solid transparent; background: transparent; border-radius: 4px; cursor: pointer; }
+nav button img { display: block; object-fit: contain; }
+nav button:hover { background: #f4efe3; }
+nav button[aria-selected=true] { background: var(--wash); border-color: var(--accent); font-weight: 700; }
+.intro { background: var(--wash); padding: 28px var(--gutter) 15px; }
+.biome-photo { margin: 0; }
+.biome-photo img { display: block; width: 100%; height: clamp(235px, 36vw, 475px); object-fit: cover; }
+.biome-photo figcaption { margin-top: 7px; font-size: 12px; color: #34484a; }
+.biome-photo a { text-underline-offset: 3px; }
+.art-credit { font-size: 12px; }
+.eyebrow { margin: 0 0 13px; color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; }
+h1, h2, h3 { font-family: 'Archivo Black', 'Open Sans', sans-serif; font-weight: 400; }
+h1 { font-size: clamp(42px, 5.4vw, 77px); line-height: 1.06; letter-spacing: -.04em; margin: 0 0 18px; }
+.collection-body { padding: 32px var(--gutter) 52px; }
+.collection-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; margin-bottom: 20px; }
+.collection-heading h2 { font-size: clamp(25px, 3vw, 35px); margin: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; }
+.cards:has(.card:only-child) { grid-template-columns: minmax(0, 550px); }
+.card { min-width: 0; border: 1px solid #dfd8cb; border-top: 3px solid var(--accent); background: #fffaf1; display: flex; flex-direction: column; }
+.card figure { margin: 0; aspect-ratio: 1.7; overflow: hidden; background: var(--wash); }
+.card img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.card img[src$='wasteland.jpg'] { object-position: top; }
+.card-content { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+.type { font-size: 13px; color: var(--accent); font-weight: 700; margin: 0 0 9px; }
+.card h3 { font-size: 26px; line-height: 1.17; margin: 0 0 9px; }
+.location { font-size: 14px; color: #4b5959; margin: 0 0 13px; }
+.description { line-height: 1.6; margin: 0 0 18px; }
+.visit { font-size: 14px; font-weight: 700; margin-top: auto; align-self: flex-start; padding: 10px 13px; background: var(--accent); color: #fff; border-radius: 3px; text-decoration: none; }
+.visit:hover { text-decoration: underline; }
+.credit, .source { font-size: 13px; color: #4b5959; line-height: 1.5; }
+.credit { margin: 12px 0 0; }
+.source { margin: 22px 0 0; }
+footer { padding: 23px var(--gutter); display: flex; align-items: baseline; gap: 10px 25px; flex-wrap: wrap; background: #10243a; color: #fffaf1; }
+.footer-name { font-weight: 700; text-decoration: none; }
+footer p { font-size: 14px; margin: 0; }
+.mission { padding: 52px var(--gutter); }
+.mission-lead { font-size: 21px; max-width: 720px; line-height: 1.5; }
+.mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; border-top: 1px solid #dfd8cb; }
+.mission-grid p, .mission-note { line-height: 1.65; }
+@media (max-width: 900px) {
+  nav { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  nav button[data-tab='mission'] { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  header { padding-block: 18px; gap: 12px; }
+  nav button { font-size: 13px; }
+  .intro { padding-top: 22px; }
+  .mission-grid { grid-template-columns: 1fr; gap: 0; }
+}
+
+.entrance { display: none; }
+.show-entrance .entrance {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  overflow: hidden;
+  background: var(--paper);
+}
+.entrance-globe {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  width: clamp(145px, 28vmin, 250px);
+  height: auto;
+  border-radius: 50%;
+  background: #17666e url('assets/globe-start.png') center / cover no-repeat;
+}
+.entrance.is-playing { animation: entrance-reveal 470ms 1.83s ease-in-out forwards; }
+.entrance.is-playing .entrance-globe {
+  background: transparent;
+  animation: entrance-zoom 1.07s 1.23s cubic-bezier(.62, .07, .76, .65) forwards;
+}
+.entrance-skip {
+  position: absolute;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  min-height: 44px;
+  padding: 7px 13px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  cursor: pointer;
+  pointer-events: auto;
+}
+@keyframes entrance-zoom {
+  to { width: 165vmax; }
+}
+@keyframes entrance-reveal {
+  to { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .show-entrance .entrance { display: none; }
+}
